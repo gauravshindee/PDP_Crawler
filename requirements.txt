@@ -3,4 +3,4 @@ requests>=2.32
 beautifulsoup4>=4.12.3
 lxml>=5.3
 openai>=1.51    # optional; your code already handles when it’s missing
-# playwright>=1.48  # optional; see note below
+playwright>=1.48  # optional; see note below
